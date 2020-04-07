@@ -7,7 +7,7 @@
   `bash build.sh`
   - 手动部署  
     - 数据库部署：  
-    创建一个 mongodb的数据库用户名密码默认为 root@example，端口开放在 27017
+    创建一个 mongodb的数据库，用户名密码默认为 root@example，端口开放在 27017
     - 后端部署：    
     ```bash
     pip3 install -r requirements.txt
@@ -18,5 +18,5 @@
     2. 将 `ThirPath/web/dist.tar.gz`解压到 nginx web目录下
     3. `service nginx restart`
 - 验证安装  
-Docker 部署访问 `http://ip:9955  `
+Docker 部署访问 `http://ip:9955  `  
 直接部署访问 `http://ip:80 ` 

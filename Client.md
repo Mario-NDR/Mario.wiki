@@ -8,4 +8,4 @@
 
   Docker 部署建议使用  
 
-  `curl http://ip:5000/install.sh |bash`
+  `curl http://ip:5000/install.sh |bash -s serverip`
